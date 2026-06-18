@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="akismetapi.net" Version="4.0.0" />
-    <PackageReference Include="mailkit" Version="4.13.0" />
+    <PackageReference Include="mailkit" Version="4.16.0" />
   </ItemGroup>
 
 </Project>
